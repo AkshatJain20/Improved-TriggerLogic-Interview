@@ -13,6 +13,7 @@
  *
  * Test Coverage: 82%
  */
+
 public class OpportunityTriggerHandler{
     
     public static void handleAfterInsertUpdate(List<Opportunity> opportunities, Map<Id, Opportunity> oldMap, Boolean isInsert) {
